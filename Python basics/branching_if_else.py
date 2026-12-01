@@ -87,5 +87,18 @@ elif a != b and a != c and b != c:
 # Ответ на задачу: 
 
 # задача 7
-
-# Ответ на задачу: 
+a = int(input())
+b = int(input())
+c = int(input())
+d = int(input())
+if b < c or d < a:
+    print(0)
+elif a <= c and d <= b:
+    print(d - c + 1)
+elif c <= a and b <= d:
+    print(b - a + 1)
+elif a <= c:
+    print(b - c + 1)
+else:
+    print(d - a + 1)
+# Ответ на задачу: 7
