@@ -78,13 +78,13 @@ else:
 a = int(input())
 b = int(input())
 c = int(input())
-if a + b < c or a + c < b or b + c < a:
+if a + b <= c or a + c <= b or b + c <= a:
     print("Вырожденный треугольник")
 elif a == b == c:
     print("Равносторонний треугольник")
 elif a != b and a != c and b != c:
     print("Разносторонний треугольник")
-# Ответ на задачу: 
+# Ответ на задачу: Разносторонний треугольник
 
 # задача 7
 a = int(input())
