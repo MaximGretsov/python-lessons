@@ -13,17 +13,35 @@ a = []
 for i in range(n):
     a = a + [i] * i
 print(a)
-
-# Ответ на задачу: 
+# Ответ на задачу: [1, 2, 2]
 
 # задача 3
-
-# Ответ на задачу: 
+n = int(input())
+array = []
+for i in range(n):
+    array += [int(input())]
+avg_num = sum(array) / len(array)
+print(avg_num)
+# Ответ на задачу: 4.2
 
 # задача 4
-
-# Ответ на задачу: 
+n = int(input())
+m = int(input())
+array = []
+for i in range(n):
+    array += [int(input())]
+for i in array:
+    if i == m:
+        print(array[m])
+# Ответ на задачу: 32
 
 # задача 5
-
-# Ответ на задачу: 
+n = int(input())
+array = []
+sum_array = 0
+for i in range(n):
+    array += [int(input())]
+for i in range(0, len(array), 2):
+    sum_array += array[i]
+print(sum_array)
+# Ответ на задачу: 6
