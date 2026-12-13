@@ -43,7 +43,7 @@ if n % 3 == 0:
     print(len(array))
 else:
     for i in range(1, n + 1):
-        array.append(n ** i)
+        array.append(n**i)
     print(*array)
 # Ответ на задачу: 8 64 512 4096 32768 262144 2097152 16777216 14
 
@@ -53,8 +53,8 @@ b = int(input())
 n = int(input())
 array = []
 for i in range(1, n + 1):
-    x  = int(input())
-    if x ** 2 == (a ** 2 + b ** 2) and x > 10 and (x % 3 == 0 or x % 4 == 0):
+    x = int(input())
+    if x**2 == (a**2 + b**2) and x > 10 and (x % 3 == 0 or x % 4 == 0):
         array.append(x)
 print(len(array))
 # Ответ на задачу: 1

@@ -1,6 +1,6 @@
 # задача 1
 x = int(input())
-while (x % 2 != 0 and x % 5 != 0):
+while x % 2 != 0 and x % 5 != 0:
     x = int(input())
 
 # задача 2
@@ -11,8 +11,8 @@ for i in range(10):
 k = int(input())
 n = int(input())
 total = 0
-while (k <= n):
-    if (k % 2 == 1):
+while k <= n:
+    if k % 2 == 1:
         total += k
     k += 1
 print(total)

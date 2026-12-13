@@ -4,7 +4,7 @@ n = int(input())
 array.append(n)
 m = int(input())
 array.append(m)
-print(array, end = " ")
+print(array, end=" ")
 print(array[0] + array[1])
 # Ответ на задачу: [12, 34] 46
 
